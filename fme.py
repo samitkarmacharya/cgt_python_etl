@@ -57,9 +57,7 @@ token_fetcher = TokenFetcher(
     password=os.getenv('FME_PASSWORD')
 )
 
-# pgtIou_token = token_fetcher.get_token()
-pgtIou_token = 'PGTIOU-9150-lTW0huI0uqWtSKvuyFbtkm4RJB3Yx3Zozuu3U-8962fmgXCHmUDmcu3htd4JF4hS2ew-inst-cas-prod-front01-xeb'
-
+ pgtIou_token = token_fetcher.get_token()
 def create_schema(schema_date, schema_name):
     """Create schema using a dynamically generated query."""
     try:
